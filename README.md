@@ -28,6 +28,18 @@
 
 <br clear="all">
 
+## 糯米的下班清单
+
+<p align="center">
+  <a href="https://github.com/tudoumaomao123-byte/tuantuan-cursor/releases/download/v1.8/Nuomi-Notion-60fps.mp4">
+    <img alt="糯米在清单里跑来跑去，给自己的年终奖添了两个零" src="docs/demo.gif" width="324">
+  </a>
+</p>
+
+[下载 30 秒完整版 · 3∶4 · 60 fps](https://github.com/tudoumaomao123-byte/tuantuan-cursor/releases/download/v1.8/Nuomi-Notion-60fps.mp4)
+
+短片里的 Notion 清单和操作由动画模拟。桌面应用会跟随鼠标并响应你的操作，不会自行编辑笔记或勾选任务。
+
 ## 安装
 
 1. 在 [Releases](https://github.com/tudoumaomao123-byte/tuantuan-cursor/releases) 下载文件名以 `macOS-arm64.zip` 结尾的安装包。
